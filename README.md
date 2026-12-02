@@ -120,6 +120,7 @@ cp -r 05-seguranca/seguranca-de-apis-e-cloud/api-security-best-practices ~/.gemi
 
 ## Padrão de manutenção
 
+- **Somente skills genéricas e portáveis:** skills específicas de projetos internos devem ficar **apenas no respectivo projeto** (ex.: `.agents/skills/` ou `.cursor/skills/` do projeto) e nunca nesta pasta ou repositório.
 - **Nova skill:** criar em `<categoria>/<subpasta>/<nome-da-skill>/SKILL.md` (em `kebab-case`) e empacotar o `.skill` sem arquivos temporários (`.DS_Store`, `__MACOSX`).
 - **Commits:** seguir os prefixos `feature/`, `fix/`, `refactor/` e `hotfix/` com descrição clara do que mudou.
 - **Regra de contexto:** evite instalar centenas de skills ao mesmo tempo no ambiente global; copie para `.agents/skills/` do projeto apenas o necessário.
