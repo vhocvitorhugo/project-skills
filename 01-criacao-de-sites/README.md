@@ -2,7 +2,7 @@
 
 > Design de interfaces, Tailwind/CSS, design systems, identidade visual, acessibilidade, e-commerce e 3D web.
 
-**Total nesta categoria:** 158 skills em 6 subpastas
+**Total nesta categoria:** 159 skills em 6 subpastas
 
 [← Voltar ao índice principal](../README.md)
 
@@ -15,7 +15,7 @@
 | [`ecommerce-e-cms/`](./ecommerce-e-cms/) | 2 |
 | [`identidade-visual-e-branding/`](./identidade-visual-e-branding/) | 10 |
 | [`tailwind-e-css/`](./tailwind-e-css/) | 29 |
-| [`ui-ux-e-design-system/`](./ui-ux-e-design-system/) | 88 |
+| [`ui-ux-e-design-system/`](./ui-ux-e-design-system/) | 89 |
 
 ## `tailwind-e-css`
 
@@ -156,6 +156,7 @@
 | [`frontend-mobile-development-component-scaffold`](./ui-ux-e-design-system/frontend-mobile-development-component-scaffold/SKILL.md) | Scaffold React and React Native components with TypeScript, accessibility, tests, styles, and documentation. |
 | [`frontend-seo`](./ui-ux-e-design-system/frontend-seo/SKILL.md) | A portable, framework-agnostic SEO system for any React or React Native-for-web frontend. |
 | [`frontend-ui-engineering`](./ui-ux-e-design-system/frontend-ui-engineering/SKILL.md) | Builds production-quality UIs. Use when building or modifying user-facing interfaces. Use when creating components, implementing layouts, ma... |
+| [`gemini-frontend-design`](./ui-ux-e-design-system/gemini-frontend-design/SKILL.md) | Design and build polished websites and web apps tailored to the brief. Use when creating or redesigning web interfaces, covering layout, col... |
 | [`image-studio`](./ui-ux-e-design-system/image-studio/SKILL.md) | Studio de geracao de imagens inteligente — roteamento automatico entre ai-studio-image (fotos humanizadas/influencer) e stability-ai (arte/ ... |
 | [`imagen`](./ui-ux-e-design-system/imagen/SKILL.md) | AI image generation skill powered by Google Gemini, enabling seamless visual content creation for UI placeholders, documentation, and design... |
 | [`javascript-typescript-typescript-scaffold`](./ui-ux-e-design-system/javascript-typescript-typescript-scaffold/SKILL.md) | Scaffold TypeScript projects with build tooling, type checking, testing, and configuration. |

@@ -2,7 +2,7 @@
 
 > Repositório centralizado e curado com **Agent Skills portáveis organizadas por categoria e subpasta de tema/tecnologia** ([agentskills.io](https://agentskills.io/) · [skills.sh](https://www.skills.sh/)) para uso no **Antigravity**, Gemini, Claude Code, Cursor e Codex.
 
-- **2.913 skills** com `portable: true` — catálogo **agnóstico de IDE**, sem paths nem dados de projetos/clientes
+- **2.915 skills** com `portable: true` — catálogo **agnóstico de IDE**, sem paths nem dados de projetos/clientes
 - **Índice por pasta:** clique em qualquer categoria para navegar pelas subpastas e descrições de cada skill
 - **Zero sobrecarga de contexto:** copie para `.agents/skills/` de cada projeto apenas as skills realmente necessárias
 
@@ -12,7 +12,7 @@
 
 | Pasta | Subpastas (Tema / Tecnologia) | Qtd. |
 | :--- | :--- | :---: |
-| [`01-criacao-de-sites/`](./01-criacao-de-sites/README.md)<br>**Criacao De Sites** | `ui-ux-e-design-system` (88), `tailwind-e-css` (29), `3d-webgl-e-canvas` (15), `acessibilidade-e-auditoria` (13), `identidade-visual-e-branding` (10), `ecommerce-e-cms` (2) | 157 |
+| [`01-criacao-de-sites/`](./01-criacao-de-sites/README.md)<br>**Criacao De Sites** | `ui-ux-e-design-system` (89), `tailwind-e-css` (29), `3d-webgl-e-canvas` (15), `acessibilidade-e-auditoria` (13), `identidade-visual-e-branding` (10), `ecommerce-e-cms` (2) | 158 |
 | [`02-front-end-e-animacoes/`](./02-front-end-e-animacoes/README.md)<br>**Front End E Animacoes** | `design-it` (49), `front-end-geral` (35), `react-e-nextjs` (20), `animacoes-emil-kowalski` (17), `vue-svelte-e-angular` (12), `animacoes-gsap` (10), `animacoes-e-motion-geral` (7) | 150 |
 | [`03-programacao-e-back-end/`](./03-programacao-e-back-end/README.md)<br>**Programacao E Back End** | `back-end-e-dev-geral` (295), `apis-e-graphql` (58), `mcp-e-ferramentas` (44), `arquitetura-e-padroes` (34), `nodejs-e-typescript` (25), `python` (22), `go-rust-e-c-cpp` (20), `java-dotnet-php-e-ruby` (17), `super-code-suite` (17), `web3-e-blockchain` (11), `code-review` (7), `robius` (5) | 555 |
 | [`04-banco-de-dados/`](./04-banco-de-dados/README.md)<br>**Banco De Dados** | `engenharia-e-ciencia-de-dados` (73), `postgresql-e-sql` (23), `prisma-drizzle-e-orms` (8), `nosql-redis-e-mongo` (5), `supabase-e-firebase` (2) | 111 |
@@ -25,7 +25,7 @@
 | [`11-ia-agentes-e-prompts/`](./11-ia-agentes-e-prompts/README.md)<br>**Ia Agentes E Prompts** | `llms-e-mlops` (118), `agentes-e-orquestracao` (74), `prompts-e-contexto` (31), `criacao-de-skills-e-meta` (25), `rag-memoria-e-embeddings` (22) | 270 |
 | [`12-mobile-e-games/`](./12-mobile-e-games/README.md)<br>**Mobile E Games** | `desenvolvimento-de-games` (25), `react-native-e-expo` (18), `ios-e-swift` (12), `android-e-flutter` (7) | 62 |
 | [`13-testes-qa-e-performance/`](./13-testes-qa-e-performance/README.md)<br>**Testes Qa E Performance** | `qa-e-performance` (40), `testes-unitarios-e-tdd` (16), `e2e-playwright-e-cypress` (11) | 67 |
-| [`14-negocios-produto-e-gestao/`](./14-negocios-produto-e-gestao/README.md)<br>**Negocios Produto E Gestao** | `pesquisa-e-produtividade` (167), `estrategia-e-negocios` (38), `financas-e-juridico` (35), `produto-e-brainstorming` (32), `gestao-de-projetos-e-agil` (31), `pesquisa-rh-e-people` (15), `pesquisa-financas` (10), `pesquisa-research` (8) | 336 |
+| [`14-negocios-produto-e-gestao/`](./14-negocios-produto-e-gestao/README.md)<br>**Negocios Produto E Gestao** | `pesquisa-e-produtividade` (167), `estrategia-e-negocios` (38), `financas-e-juridico` (35), `produto-e-brainstorming` (32), `gestao-de-projetos-e-agil` (31), `pesquisa-rh-e-people` (15), `pesquisa-financas` (10), `pesquisa-research` (9) | 337 |
 
 ---
 

@@ -2,7 +2,7 @@
 
 > Produto/brainstorming, gestão de projetos/ágil, estratégia, finanças/jurídico e pesquisa/produtividade.
 
-**Total nesta categoria:** 336 skills
+**Total nesta categoria:** 337 skills
 
 [← Voltar ao índice principal](../README.md)
 
@@ -15,7 +15,7 @@
 | [`gestao-de-projetos-e-agil/`](./gestao-de-projetos-e-agil/) | 31 |
 | [`pesquisa-e-produtividade/`](./pesquisa-e-produtividade/) | 167 |
 | [`pesquisa-financas/`](./pesquisa-financas/) | 10 |
-| [`pesquisa-research/`](./pesquisa-research/) | 8 |
+| [`pesquisa-research/`](./pesquisa-research/) | 9 |
 | [`pesquisa-rh-e-people/`](./pesquisa-rh-e-people/) | 15 |
 | [`produto-e-brainstorming/`](./produto-e-brainstorming/) | 32 |
 
@@ -230,6 +230,7 @@
 | [`data-privacy-controls`](./pesquisa-e-produtividade/data-privacy-controls/SKILL.md) | Data privacy control register: data category, lawful basis, retention period, access roles, encryption and consent requirement per module. U... |
 | [`day-book`](./pesquisa-e-produtividade/day-book/SKILL.md) | Daily cash, bank and digital day book: opening and closing balances per book, in/out movements, debit/credit presentation and reconciliation... |
 | [`decision-navigator`](./pesquisa-e-produtividade/decision-navigator/SKILL.md) | Guide stuck or overwhelmed users through targeted branching questions until they reach concrete next steps. |
+| [`deep-research`](./pesquisa-research/deep-research/SKILL.md) | Conduct deep, multi-agent research on complex topics by spawning parallel subagents that independently search, analyze, and synthesize infor... |
 | [`deep-research-framework`]](./pesquisa-research/deep-research-framework/SKILL.md/SKILL.md) | Framework for deep research reports: define the question and tier sources first, cross-verify, then write conclusion-first reports with expl... |
 | [`deepapi`](./pesquisa-e-produtividade/deepapi/SKILL.md) | Use DeepAPI for supported scraping, research, and email workflows with explicit credentials and approval. |
 | [`dei-dashboard`](./pesquisa-e-produtividade/dei-dashboard/SKILL.md) | Diversity, equity and inclusion dashboard: metric by department and period, value against target, group size and minimum-threshold flag. Use... |
